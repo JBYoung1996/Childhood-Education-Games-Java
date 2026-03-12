@@ -1,0 +1,11 @@
+Jumped, Asked, Liked, Picked, Cooked, Looked, Walked, Talked, Helped, Hopped, 
+Stopped, Dropped, Kissed, Missed, Passed, Dressed, Wished, Washed, Brushed, 
+Flashed, Fixed, Boxed, Laughed, Checked, Placed, Raced, Baked, Snapped, Played, 
+Stayed, Showed, Snowed, Called, Filled, Rolled, Pulled, Cleaned, Rained, 
+Opened, Turned, Smiled, Closed, Loved, Lived, Hugged, Tagged, Wagged, Begged, 
+Scared, Shared, Cried, Tried, Burned, Charmed, Seemed, Planned, Wanted, 
+Needed, Started, Ended, Planted, Painted, Waited, Shouted, Counted, Pointed, 
+Grunted, Folded, Melted, Landed, Rested, Trusted, Hunted, Printed, Acted, 
+Added, Lifted, Gifted, Tested, Tasted, Grinned, Buzzed, Pushed, Pulled, 
+Filled, Spilled, Yelled, Called, Smelled, Rolled, Rocked, Locked, Kicked, 
+Licked, Picked, Ticked, Tossed, Messed, Huffed, Puffed
